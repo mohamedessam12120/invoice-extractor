@@ -1,0 +1,20 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# generated data (reproducible from scripts/generate_invoices.py)
+data/
+
+# logs
+logs/
+*.log
+
+# editor
+.vscode/

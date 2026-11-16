@@ -1,0 +1,11 @@
+.venv/
+.git/
+data/
+logs/
+*.log
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+reports/
+n8n/
